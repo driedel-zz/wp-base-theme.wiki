@@ -8,7 +8,7 @@ Este tema foi criado para melhorar a organização dos arquivos da pasta `Themes
 
 ## Requisitos mínimos e organização
 
-* [Setup inicial](https://bitbucket.org/danilo_riedel/wp-base-theme/wiki/Setup%20inicial) - Requisitos mínimos e configurações avançadas.
+* [Setup inicial](https://github.com/driedel/wp-base-theme/wiki/Setup-inicial) - Requisitos mínimos e configurações avançadas.
 * Instalação do Wordpress - O tema não possui nenhum arquivo relacionado a nenhuma versão do core do Wordpress
 
 ---------------------------------------
