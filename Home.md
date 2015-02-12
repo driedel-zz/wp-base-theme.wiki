@@ -27,13 +27,9 @@ Este tema foi criado para melhorar a organização dos arquivos da pasta `Themes
 ## Próximos passos 
 	Sempre relacionar a um Issue e colocar link para maiores detalhes.
 
-* [#1 - minify](https://bitbucket.org/danilo_riedel/wp-base-theme/issue/1/minify-css-e-js)
-* [#2 - Title das páginas](https://bitbucket.org/danilo_riedel/wp-base-theme/issue/2/t-tulo-das-p-ginas)
-* [#3 - Helper title](https://bitbucket.org/danilo_riedel/wp-base-theme/issue/3/helper-title)
-* [#4 - Language](https://bitbucket.org/danilo_riedel/wp-base-theme/issue/4/language)
-* [#5 - Plugins do Wordpress](https://bitbucket.org/danilo_riedel/wp-base-theme/issue/5/plugins-do-wordpress)
-* [#6 - SEO](https://bitbucket.org/danilo_riedel/wp-base-theme/issue/6/seo)
-* [#7 - Open Graph protocol](https://bitbucket.org/danilo_riedel/wp-base-theme/issue/7/open-graph-protocol)
+* [#1 - Language](https://github.com/driedel/wp-base-theme/issues/1)
+* [#2 - SEO](https://github.com/driedel/wp-base-theme/issues/2)
+* [#3 - Open Graph protocol](https://github.com/driedel/wp-base-theme/issues/3)
 
 ---------------------------------------
 
